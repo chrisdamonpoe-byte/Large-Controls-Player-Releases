@@ -115,6 +115,44 @@ sudo rm /etc/polkit-1/rules.d/10-local-system-updates.rules
 
 [Polkit authorization rules](https://www.freedesktop.org/software/polkit/docs/latest/polkit.8.html#polkit-rules)
 
+## Mount USB music drives automatically
+
+Raspberry Pi OS Lite has no desktop automounter. If a drive is missing from the player's folder picker, plug it in and check whether the Pi detects it:
+
+```sh
+lsblk -o NAME,TRAN,SIZE,FSTYPE,LABEL,MOUNTPOINTS
+```
+
+Look for the USB disk and its filesystem partition. A blank `MOUNTPOINTS` field means the partition is still unmounted. For a manual test, replace `/dev/sda1` below with the USB partition you identified. Use your regular Pi login.
+
+```sh
+udisksctl mount -b /dev/sda1
+```
+
+Use the printed path in **Library → + Folder**. For example, a drive named `REKORDTEST` may appear at `/media/YOUR_PI_USER/REKORDTEST`. Select the music folder inside it if needed. If Pi Connect shows an authorization error, try the command from the attached console. If the drive never appears in `lsblk`, check the USB connection before attempting a mount.
+
+To mount removable drives when the labwc session starts and when you plug them in, install udiskie:
+
+```sh
+sudo apt install --no-install-recommends udiskie
+```
+
+Paste this block once as the account that runs the player:
+
+```sh
+mkdir -p ~/.config/labwc
+cat >> ~/.config/labwc/autostart <<'EOF'
+
+# Automatically mount removable USB drives.
+udiskie --automount --no-tray --no-notify >> "$HOME/udiskie.log" 2>&1 &
+EOF
+chmod u+x ~/.config/labwc/autostart
+```
+
+Leave the drive plugged in and reboot. After the player opens, run `lsblk` again to confirm that the partition has a mount point. If it does not, run `tail -n 30 ~/udiskie.log`. Use **USB Eject** in the player's music folder settings before unplugging the drive.
+
+[Raspberry Pi external storage guide](https://www.raspberrypi.com/documentation/computers/configuration.html#external-storage) · [udiskie manual](https://manpages.debian.org/trixie/udiskie/udiskie.8.en.html)
+
 ## Recover a blank screen
 
 The labwc **Reconfigure** menu reloads labwc's settings. If you see that menu but the player never opens, read the launch log from Pi Connect:
