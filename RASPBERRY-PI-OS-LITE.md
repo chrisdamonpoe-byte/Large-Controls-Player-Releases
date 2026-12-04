@@ -87,6 +87,34 @@ Under the last `[all]` section, set `disable_splash=1`. If the setting is alread
 
 [Raspberry Pi firmware splash setting](https://www.raspberrypi.com/documentation/computers/config_txt.html#disable_splash) · [Plymouth splash settings](https://www.raspberrypi.com/documentation/computers/configuration.html#configure-splash-screens)
 
+## Optional system updates without a password prompt
+
+On a minimal Lite setup, the graphical authentication prompt may be unavailable. This rule lets a single user authorize PackageKit repository updates from the active local session on the Pi. The player requests trusted packages for **Settings → System updates**. The rule applies to other PackageKit clients running as that user in the same session as well.
+
+Replace `YOUR_PI_USER` with the account that runs the player. Run `whoami` on the Pi if you need to check it. Paste the full block into Pi Connect, SSH, or the local console:
+
+```sh
+sudo tee /etc/polkit-1/rules.d/10-local-system-updates.rules >/dev/null <<'EOF'
+polkit.addRule(function(action, subject) {
+    if (action.id === "org.freedesktop.packagekit.system-update" &&
+        subject.user === "YOUR_PI_USER" &&
+        subject.local && subject.active) {
+        return polkit.Result.YES;
+    }
+});
+EOF
+```
+
+Polkit reloads the rule automatically. On the Pi's touchscreen, open **Settings → System updates → Install updates**. This rule covers system updates. The separate **App updates** installer uses its own authorization.
+
+To restore the default authorization, remove the rule:
+
+```sh
+sudo rm /etc/polkit-1/rules.d/10-local-system-updates.rules
+```
+
+[Polkit authorization rules](https://www.freedesktop.org/software/polkit/docs/latest/polkit.8.html#polkit-rules)
+
 ## Recover a blank screen
 
 The labwc **Reconfigure** menu reloads labwc's settings. If you see that menu but the player never opens, read the launch log from Pi Connect:
