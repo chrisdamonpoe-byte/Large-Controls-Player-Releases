@@ -55,6 +55,38 @@ sudo reboot
 
 The player should open fullscreen on the Pi's display. Turn off **Start at login** in the player to skip the automatic launch on the next boot.
 
+## Optional Victory or custom boot splash
+
+Plymouth with Raspberry Pi's `pix` theme was tested on Lite. Copy your PNG into `~/Downloads`. Run the following commands in Pi Connect, replacing `mysplash2.png` with your filename.
+
+```sh
+sudo apt update
+sudo apt install plymouth rpd-plym-splash
+```
+
+After installation, back up the original image, copy yours in, and rebuild the boot image.
+
+```sh
+sudo cp -n /usr/share/plymouth/themes/pix/splash.png "$HOME/pix-splash-original.png" &&
+sudo cp "$HOME/Downloads/mysplash2.png" /usr/share/plymouth/themes/pix/splash.png &&
+sudo plymouth-set-default-theme --rebuild-initrd pix
+```
+
+In `sudo raspi-config`, enable **System Options → Splashscreen** if needed. Reboot to check your image on the attached display. Use this Plymouth method with the normal kernel command line. The separate `configure-splash` method changes kernel boot parameters and stalled on the Lite setup used for this guide.
+
+### Hide the firmware rainbow
+
+The rainbow appears before Plymouth. To hide it, back up and edit the firmware configuration.
+
+```sh
+sudo cp -n /boot/firmware/config.txt "$HOME/config.txt.before-rainbow"
+sudo nano /boot/firmware/config.txt
+```
+
+Under the last `[all]` section, set `disable_splash=1`. If the setting is already there, change its value. Save with **Ctrl+O**, press **Enter**, then exit with **Ctrl+X** and reboot. Set it back to `0` to restore the rainbow.
+
+[Raspberry Pi firmware splash setting](https://www.raspberrypi.com/documentation/computers/config_txt.html#disable_splash) · [Plymouth splash settings](https://www.raspberrypi.com/documentation/computers/configuration.html#configure-splash-screens)
+
 ## Recover a blank screen
 
 The labwc **Reconfigure** menu reloads labwc's settings. If you see that menu but the player never opens, read the launch log from Pi Connect:
