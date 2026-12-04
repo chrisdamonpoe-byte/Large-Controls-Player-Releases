@@ -4,6 +4,7 @@ Large Controls Player is a music and live radio player for Raspberry Pi OS. Its 
 
 - [Download the latest installer](https://github.com/chrisdamonpoe-byte/Large-Controls-Player-Releases/releases/latest)
 - Install the latest version once with Raspberry Pi OS's Default Package Installer, then reopen the player.
+- Using Raspberry Pi OS Lite? Follow the [command-line install and boot setup](RASPBERRY-PI-OS-LITE.md).
 - Future releases appear automatically under **Settings > App updates**. No GitHub account or token is needed on the Pi.
 - For a manual transfer, copy the .deb and matching .deb.sig into Downloads and choose **Install from Downloads** in the player.
 
