@@ -40,6 +40,14 @@ Captured in Large Controls Player 0.9.62 at 1280 × 800 with screen rotation set
 | --- | --- | --- |
 | <img src="screenshots/landscape-now-playing.png" width="320" alt="Now Playing in landscape with weather, speaker mute and playback controls"> | <img src="screenshots/landscape-equalizer.png" width="320" alt="Ten-band equalizer in landscape"> | <img src="screenshots/landscape-library.png" width="320" alt="Music Library in landscape with song and playlist controls"> |
 
+### E-Paper landscape
+
+Captured in Large Controls Player 0.9.62 at 1280 × 800 using the Windows demo.
+
+| Now Playing | Equalizer | Music Library |
+| --- | --- | --- |
+| <img src="screenshots/e-paper-landscape-now-playing.png" width="320" alt="Landscape Now Playing in the E-Paper theme"> | <img src="screenshots/e-paper-landscape-equalizer.png" width="320" alt="Landscape Equalizer in the E-Paper theme"> | <img src="screenshots/e-paper-landscape-library.png" width="320" alt="Landscape Music Library in the E-Paper theme"> |
+
 ### E-Paper theme
 
 | Now Playing | Equalizer | Music Library |
