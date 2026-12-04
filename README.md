@@ -25,6 +25,7 @@ Large Controls Player is a music and live radio player for Raspberry Pi OS. Its 
 
 - **TheAudioDB** as a second artist-and-album search when MusicBrainz finds no confident match. Evaluate API access and artwork caching terms before integration. [TheAudioDB API terms](https://www.theaudiodb.com/docs_terms_of_use.php)
 - **Fanart.tv** as a cover fallback when MusicBrainz identifies an album but Cover Art Archive has no image. Match the MusicBrainz release group ID and verify API key and artwork requirements before integration. [Fanart.tv API documentation](https://api.fanart.tv/)
+- **Discogs** as an optional release lookup for vinyl, singles, and compilations. Use release details to distinguish editions and link to the matching Discogs entry. Discogs classifies cover images as restricted content and limits caching. [Discogs API terms](https://support.discogs.com/hc/en-us/articles/360009334593-API-Terms-of-Use)
 
 ## Screenshots
 
