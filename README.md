@@ -21,6 +21,11 @@ Large Controls Player is a music and live radio player for Raspberry Pi OS. Its 
 - **Raspberry Pi controls** include Wi-Fi and Bluetooth management, optional Start at login, Close app, Shutdown, and Reboot.
 - **Updates** include Raspberry Pi OS package updates and signed app updates. Pulsing red dots signal available updates. App updates can be downloaded from GitHub or installed from Downloads.
 
+## Album artwork ideas
+
+- **TheAudioDB** as a second artist-and-album search when MusicBrainz finds no confident match. Evaluate API access and artwork caching terms before integration. [TheAudioDB API terms](https://www.theaudiodb.com/docs_terms_of_use.php)
+- **Fanart.tv** as a cover fallback when MusicBrainz identifies an album but Cover Art Archive has no image. Match the MusicBrainz release group ID and verify API key and artwork requirements before integration. [Fanart.tv API documentation](https://api.fanart.tv/)
+
 ## Screenshots
 
 Captured in Large Controls Player 0.9.42 with sample music.
