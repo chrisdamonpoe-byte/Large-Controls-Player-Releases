@@ -1,6 +1,6 @@
 # Large Controls Player
 
-Large Controls Player is a music and live radio player for Raspberry Pi OS. Its large touch controls and portrait layout are designed for small screens. This repository provides the signed Debian installers and screenshots.
+Large Controls Player is a music and live radio player for Raspberry Pi OS. Its large touch controls support portrait and landscape displays. This repository provides the signed Debian installers and screenshots.
 
 - [Download the latest installer](https://github.com/chrisdamonpoe-byte/Large-Controls-Player-Releases/releases/latest)
 - Install the latest version once with Raspberry Pi OS's Default Package Installer, then reopen the player.
@@ -8,10 +8,12 @@ Large Controls Player is a music and live radio player for Raspberry Pi OS. Its 
 - Future releases appear automatically under **Settings > App updates**. No GitHub account or token is needed on the Pi.
 - For a manual transfer, copy the .deb and matching .deb.sig into Downloads and choose **Install from Downloads** in the player.
 
-## Features in the latest source
+## Features in 0.9.84
 
 - **Now Playing** has large playback, volume and seek controls, shuffle and repeat, album artwork, and an optional live spectrum. After a close or reboot, the last track and position return paused. Tap the speaker icon to mute or restore the previous level on Now Playing, Live Radio, and the Android Auto panel.
-- **Live Radio** is built in, with station logos, search, genre filters, and favorites. Gold stars mark favorites, Previous and Next cycle through them first, and **Media** returns to the music screen. The selected station and favorite button sit above the station grid, with a wide volume slider below it.
+- **Landscape dashboard** has a large GPS speedometer with a needle and numeric MPH, album artwork and track details, and larger previous, play, next, and Power controls. The gear, fuel, voltage, turn signals, and warning lights are display elements awaiting live vehicle data.
+- **Optional second-screen portrait remote** shares playback with the main player. It has album or station artwork, a clock and weather strip, a configurable logo, volume and mute, seek, and large transport controls. Its own Library shows songs and playlists with large touch targets. Power opens a local shutdown and reboot confirmation.
+- **Live Radio** is built in, with station logos, search, genre filters, and favorites. Gold stars mark favorites, Previous and Next cycle through them first, and **Media** returns to the music screen. Landscape Radio puts navigation and playback on the left, volume on the right, and a wider station grid in the center. Portrait keeps a horizontal volume slider below the grid.
 - **Music library** combines local, USB, and shared folders. Search the library, rescan for new music, safely eject a configured USB drive, and optionally download missing album covers.
 - **Playlists** can be created, renamed, reordered, and deleted. Import M3U, M3U8, or PLS files, or use **+ Playlist** beside a song to add it to an existing playlist.
 - **Equalizer** provides ten bands, built-in and named presets, a Preamp from -12 to +6 dB, and a Limiter switch. Named presets save the EQ bands and Preamp gain.
@@ -20,6 +22,10 @@ Large Controls Player is a music and live radio player for Raspberry Pi OS. Its 
 - **Android Auto** runs through LIVI with wired and wireless setup. The embedded panel fits the available space and keeps **Maps**, **Audio**, and **Media** in the bottom bar. Fullscreen launch is also available.
 - **Raspberry Pi controls** include Wi-Fi and Bluetooth management, optional Start at login, Close app, Shutdown, and Reboot.
 - **Updates** include Raspberry Pi OS package updates and signed app updates. Pulsing red dots signal available updates. App updates can be downloaded from GitHub or installed from Downloads.
+
+## Optional second screen
+
+On a dual-display Raspberry Pi, add `LARGECONTROLS_CONTROLS_OUTPUT=HDMI-A-2` to `/etc/default/largecontrols` if that is the name of the portrait display. Restart the player. If the portrait panel is upside down, set `LARGECONTROLS_CONTROLS_ROTATION=270` or `90` to match the mount. Labwc may require a window placement rule for **Large Controls Remote** and a separate touch-to-output mapping for each USB touchscreen.
 
 ## Album artwork ideas
 
