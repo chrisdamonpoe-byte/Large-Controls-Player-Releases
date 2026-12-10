@@ -8,7 +8,13 @@ Large Controls Player is a music and live radio player for Raspberry Pi OS. Its 
 - Future releases appear automatically under **Settings > App updates**. No GitHub account or token is needed on the Pi.
 - For a manual transfer, copy the .deb and matching .deb.sig into Downloads and choose **Install from Downloads** in the player.
 
-## Features in 0.9.84
+## Android Bluetooth remote
+
+[Download the Android APK](https://github.com/chrisdamonpoe-byte/Large-Controls-Player-Releases/releases/tag/v0.9.96). Large Controls Remote 0.2.1 requires Android 12 or later and pairs directly with Large Controls Player on the Pi over Bluetooth. Use it to see cover art and track details, control playback and volume, browse songs and playlists, and adjust the Pi's ten-band equalizer, preamp, limiter and presets. For the Equalizer page, use Pi player 0.9.96 or later.
+
+Turn on Bluetooth on both devices. On the Pi, go to **Settings → Android Remote → Pair Remote**. In the phone app, tap **Connect**, grant Nearby devices access and enter the six-digit code from the Pi. If prompted for a Bluetooth passkey, check that it matches on both screens and confirm on both devices. Install APK updates over the existing Android app to keep its pairing.
+
+## Features
 
 - **Now Playing** has large playback, volume and seek controls, shuffle and repeat, album artwork, and an optional live spectrum. After a close or reboot, the last track and position return paused. Tap the speaker icon to mute or restore the previous level on Now Playing, Live Radio, and the Android Auto panel.
 - **Landscape dashboard** has a large GPS speedometer with a needle and numeric MPH, album artwork and track details, and larger previous, play, next, and Power controls. The gear, fuel, voltage, turn signals, and warning lights are display elements awaiting live vehicle data.
