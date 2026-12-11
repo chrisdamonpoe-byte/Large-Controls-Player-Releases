@@ -18,6 +18,12 @@ Turn on Bluetooth on both devices. On the Pi, go to **Settings → Android Remot
 
 [See the Android Remote screenshots](#android-remote-screenshots).
 
+## FAQ
+
+### Does the Android Remote work with other music players?
+
+The Android Remote works exclusively with Large Controls Player running on a Raspberry Pi. Pair it over Bluetooth to control playback, browse the music library on the Pi, and adjust the equalizer. It cannot play music on its own.
+
 ## Features
 
 - **Now Playing** has large playback, volume and seek controls, shuffle and repeat, album artwork, and an optional live spectrum. After a close or reboot, the last track and position return paused. Tap the speaker icon to mute or restore the previous level on Now Playing, Live Radio, and the Android Auto panel.
