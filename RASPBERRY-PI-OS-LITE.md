@@ -55,6 +55,23 @@ sudo reboot
 
 The player should open fullscreen on the Pi's display. Turn off **Start at login** in the player to skip the automatic launch on the next boot.
 
+## Pair a SmartRemote DQX-Q16
+
+1. Install Large Controls Player 0.9.101 or later and reopen the player. If the remote has been used with a phone or another Pi, temporarily turn off Bluetooth on that device.
+2. Wake the remote and put it into pairing mode near the Pi. Briefly pressing the top left-arrow button wakes the DQX-Q16.
+3. On the Pi, open **Settings → Wi-Fi & Bluetooth → Bluetooth devices**. Tap **SmartRemote · Pair**. If the Pi asks for confirmation, approve SmartRemote. The row shows **Disconnect** once the remote is connected.
+4. Return to the player and try Play/Pause, Next/Previous and Volume Up/Down. If it connects but the buttons do nothing after an update, verify the version in Settings, reopen the player, then unpair and pair SmartRemote again if needed. Re-pairing fixed this on the tested Pi.
+
+If the picker returns to **Pair** without a useful error, you can pair from a terminal and see BlueZ's response. Run:
+
+```text
+bluetoothctl
+agent DisplayYesNo
+scan on
+```
+
+Wake the remote. When **SmartRemote** appears, use the address next to it. While it is still awake, type `pair ADDRESS` with that address. If it is already paired, use `connect ADDRESS` instead. Answer `yes` only if the prompt is for your remote. Use `info ADDRESS` to check for `Paired: yes` and `Connected: yes`. Type `scan off` and `quit` when finished. If you need to clear an old pairing, `remove ADDRESS` removes that device's pairing from this Pi, then you can scan and pair it again. [Debian Bluetooth pairing reference](https://manpages.debian.org/trixie/bluez/bluetoothctl.1.en.html#pair)
+
 ## Optional Victory or custom boot splash
 
 Plymouth with Raspberry Pi's `pix` theme was tested on Lite. Copy your PNG into `~/Downloads`. Run the following commands in Pi Connect, replacing `mysplash2.png` with your filename.

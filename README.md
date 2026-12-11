@@ -31,6 +31,10 @@ Turn on Bluetooth on both devices. On the Pi, go to **Settings → Android Remot
 - **Raspberry Pi controls** include Wi-Fi and Bluetooth management, optional Start at login, Close app, Shutdown, and Reboot.
 - **Updates** include Raspberry Pi OS package updates and signed app updates. Pulsing red dots signal available updates. App updates can be downloaded from GitHub or installed from Downloads.
 
+## Bluetooth handlebar remote
+
+Large Controls Player 0.9.101 supports Play/Pause, track navigation and volume from the SmartRemote DQX-Q16. See the [SmartRemote pairing and troubleshooting steps](RASPBERRY-PI-OS-LITE.md#pair-a-smartremote-dqx-q16).
+
 ## Optional second screen
 
 On a dual-display Raspberry Pi, add `LARGECONTROLS_CONTROLS_OUTPUT=HDMI-A-2` to `/etc/default/largecontrols` if that is the name of the portrait display. Restart the player. If the portrait panel is upside down, set `LARGECONTROLS_CONTROLS_ROTATION=270` or `90` to match the mount. Labwc may require a window placement rule for **Large Controls Remote** and a separate touch-to-output mapping for each USB touchscreen.
