@@ -16,6 +16,8 @@ Tap the version under the clock in the Android app to check for updates. A red d
 
 Turn on Bluetooth on both devices. On the Pi, go to **Settings → Android Remote → Pair Remote**. In the phone app, tap **Connect**, grant Nearby devices access and enter the six-digit code from the Pi. If prompted for a Bluetooth passkey, check that it matches on both screens and confirm on both devices. Install APK updates over the existing Android app to keep its pairing.
 
+[See the Android Remote screenshots](#android-remote-screenshots).
+
 ## Features
 
 - **Now Playing** has large playback, volume and seek controls, shuffle and repeat, album artwork, and an optional live spectrum. After a close or reboot, the last track and position return paused. Tap the speaker icon to mute or restore the previous level on Now Playing, Live Radio, and the Android Auto panel.
@@ -97,3 +99,11 @@ Browse stations by genre, search by name, and tap the star to save a favorite. S
 | Dark | E-Paper |
 | --- | --- |
 | <img src="screenshots/radio-favorites.png" width="240" alt="Live Radio station logos and gold favorite stars in Dark theme"> | <img src="screenshots/e-paper-radio-favorites.png" width="240" alt="Live Radio station logos and gold favorite stars in E-Paper theme"> |
+
+### Android Remote screenshots
+
+Large Controls Remote 0.2.6 on Android, shown with sample music and EQ settings.
+
+| Now Playing | Library | Equalizer |
+| --- | --- | --- |
+| [<img src="screenshots/android-remote-0.2.6-now-playing.png" width="240" alt="Android Remote Now Playing with album artwork, playback buttons, and volume slider">](screenshots/android-remote-0.2.6-now-playing.png) | [<img src="screenshots/android-remote-0.2.6-library.png" width="240" alt="Android Remote song library with Songs and Playlists tabs">](screenshots/android-remote-0.2.6-library.png) | [<img src="screenshots/android-remote-0.2.6-equalizer.png" width="240" alt="Android Remote equalizer with preset, preamp, limiter, and band controls">](screenshots/android-remote-0.2.6-equalizer.png) |
