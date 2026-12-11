@@ -10,9 +10,9 @@ Large Controls Player is a music and live radio player for Raspberry Pi OS. Its 
 
 ## Android Bluetooth remote
 
-[Download the Android APK](https://github.com/chrisdamonpoe-byte/Large-Controls-Player-Releases/releases/tag/android-v0.2.5). Large Controls Remote 0.2.5 requires Android 12 or later and pairs directly with Large Controls Player on the Pi over Bluetooth. Use it to see cover art and track details, control playback and volume, browse songs and playlists, and adjust the Pi's ten-band equalizer, preamp, limiter and presets. For the Equalizer page, use Pi player 0.9.96 or later.
+[Download the Android APK](https://github.com/chrisdamonpoe-byte/Large-Controls-Player-Releases/releases/tag/android-v0.2.6). Large Controls Remote 0.2.6 requires Android 12 or later and pairs directly with Large Controls Player on the Pi over Bluetooth. Use it to see cover art and track details, control playback and volume, browse songs and playlists, and adjust the Pi's ten-band equalizer, preamp, limiter and presets. For the Equalizer page, use Pi player 0.9.96 or later.
 
-Tap the version at the bottom of the Android app to check for updates. A red dot indicates a newer Android APK.
+Tap the version under the clock in the Android app to check for updates. A red dot indicates a newer Android APK.
 
 Turn on Bluetooth on both devices. On the Pi, go to **Settings → Android Remote → Pair Remote**. In the phone app, tap **Connect**, grant Nearby devices access and enter the six-digit code from the Pi. If prompted for a Bluetooth passkey, check that it matches on both screens and confirm on both devices. Install APK updates over the existing Android app to keep its pairing.
 
