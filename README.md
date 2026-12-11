@@ -47,6 +47,17 @@ On a dual-display Raspberry Pi, add `LARGECONTROLS_CONTROLS_OUTPUT=HDMI-A-2` to 
 
 ## Screenshots
 
+### Landscape dashboard and RPM indicator
+
+Large Controls Player 0.9.101, rendered at 1600 × 900 with sample readings. The **RPM indicator** fills from the bottom up the left rim of the speedometer. The number at the top reports engine RPM. The screenshots show **3,250 RPM**, with green active segments in Dark and black active segments in E-Paper. The bike telemetry shown here is demo data.
+
+| Dark | E-Paper |
+| --- | --- |
+| [![Dark landscape dashboard showing 3,250 RPM and green segments along the left rim](screenshots/dashboard-0.9.101-dark.png)](screenshots/dashboard-0.9.101-dark.png) | [![E-Paper landscape dashboard showing 3,250 RPM and black segments along the left rim](screenshots/dashboard-0.9.101-e-paper.png)](screenshots/dashboard-0.9.101-e-paper.png) |
+
+### Portrait
+
+
 Captured in Large Controls Player 0.9.42 with sample music.
 
 | Now Playing | Equalizer |
