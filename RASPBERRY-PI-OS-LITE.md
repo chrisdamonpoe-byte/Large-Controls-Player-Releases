@@ -57,10 +57,16 @@ The player should open fullscreen on the Pi's display. Turn off **Start at login
 
 ## Pair a SmartRemote DQX-Q16
 
-1. Install Large Controls Player 0.9.101 or later and reopen the player. If the remote has been used with a phone or another Pi, temporarily turn off Bluetooth on that device.
-2. Wake the remote and put it into pairing mode near the Pi. Briefly pressing the top left-arrow button wakes the DQX-Q16.
-3. On the Pi, open **Settings → Wi-Fi & Bluetooth → Bluetooth devices**. Tap **SmartRemote · Pair**. If the Pi asks for confirmation, approve SmartRemote. The row shows **Disconnect** once the remote is connected.
-4. Return to the player and try Play/Pause, Next/Previous and Volume Up/Down. If it connects but the buttons do nothing after an update, verify the version in Settings, reopen the player, then unpair and pair SmartRemote again if needed. Re-pairing fixed this on the tested Pi.
+1. Install **0.9.111 or later** and reopen Large Controls Player. If another phone or Pi usually connects to this remote, temporarily turn off Bluetooth on that device.
+2. On the Pi, open **Settings → Wi-Fi & Bluetooth → Bluetooth devices**. Turn on Bluetooth if needed. Tap **Pair SmartRemote** before waking the remote.
+3. As soon as the **Classic + BLE** countdown starts, put the DQX-Q16 into pairing mode near the Pi. The top left-arrow button wakes it. **Don't wait for the countdown to finish.** The Pi listens for 60 seconds, but the remote may stay awake for only about 10 seconds.
+4. If the remote goes to sleep, put it back into pairing mode while the countdown is running. The player retries when it detects a fresh signal from the same remote. If the timer expires, tap **Pair SmartRemote** again.
+5. If an approval prompt appears, check that it's your remote before tapping **Allow**. Pairing can also finish without a prompt. The **Disconnect** button means the remote is connected.
+6. Test Play/Pause, Previous/Next and Volume Up/Down. After restarting the Pi, wake the remote and check that it reconnects.
+
+**Already paired?** Keep a working pairing. If the row shows **Connect**, try that first. To clear a stale pairing, tap **Forget** beside SmartRemote, confirm **Forget device**, and repeat the steps above. This removes the saved pairing from this Pi.
+
+The player pauses its own scan before requesting a connection. If the connection fails, it resumes scanning for the rest of the countdown. This sequence worked on the bench and on the motorcycle with a second DQX-Q16.
 
 If the picker returns to **Pair** without a useful error, you can pair from a terminal and see BlueZ's response. Run:
 

@@ -41,7 +41,7 @@ The Android Remote works exclusively with Large Controls Player running on a Ras
 
 ## Bluetooth handlebar remote
 
-Large Controls Player 0.9.101 supports Play/Pause, track navigation and volume from the SmartRemote DQX-Q16. See the [SmartRemote pairing and troubleshooting steps](RASPBERRY-PI-OS-LITE.md#pair-a-smartremote-dqx-q16).
+Large Controls Player 0.9.111 supports Play/Pause, track navigation and volume from the SmartRemote DQX-Q16. Tap **Pair SmartRemote** first, then wake the remote during the countdown. See the [SmartRemote pairing and troubleshooting steps](RASPBERRY-PI-OS-LITE.md#pair-a-smartremote-dqx-q16).
 
 ## Optional second screen
 
